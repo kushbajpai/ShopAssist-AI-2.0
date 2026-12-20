@@ -1,5 +1,7 @@
 # ShopAssist AI 2.0
 
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue) ![OpenAI](https://img.shields.io/badge/OpenAI-Function%20Calling-412991) ![Tests](https://img.shields.io/badge/tests-pytest-green) ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
+
 An intelligent laptop recommendation chatbot leveraging OpenAI's Function Calling API for streamlined and efficient product recommendations.
 
 ## Features
@@ -51,8 +53,8 @@ shopassist_ai/
 pip install uv
 
 # Clone the repository
-git clone <repository-url>
-cd ShopAssist-AI
+git clone https://github.com/kushbajpai/ShopAssist-AI-2.0.git
+cd ShopAssist-AI-2.0
 
 # Create virtual environment and install dependencies
 uv venv
@@ -64,8 +66,8 @@ uv pip install -e ".[dev]"
 
 ```bash
 # Clone the repository
-git clone <repository-url>
-cd ShopAssist-AI
+git clone https://github.com/kushbajpai/ShopAssist-AI-2.0.git
+cd ShopAssist-AI-2.0
 
 # Create virtual environment
 python -m venv venv
@@ -77,9 +79,12 @@ pip install -e ".[dev]"
 
 ## Configuration
 
-1. Update the environment file:
+1. Copy the example environment file:
+   ```bash
+   cp .env.example .env
+   ```
 
-2. Add your OpenAI API key to `.env`:
+2. Add your OpenAI API key to `.env` (it is git-ignored, so the key stays local):
    ```
    OPENAI_API_KEY=your_api_key_here
    ```
@@ -219,3 +224,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Support
 
 For questions or issues, please open an issue on GitHub.
+
+---
+
+Built by [Kushagra Bajpai](https://kushagrabajpai.lovable.app/) · [GitHub](https://github.com/kushbajpai) · [LinkedIn](https://www.linkedin.com/in/kushbajpai/)
