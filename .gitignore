@@ -2,3 +2,7 @@
 .vscode/
 __pycache__
 .coverage
+# Local secrets
+.env
+.venv/
+*.egg-info/
